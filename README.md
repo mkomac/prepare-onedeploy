@@ -227,7 +227,7 @@ prepare-onedeploy/
 - [prepare-onedeploy](https://github.com/mkomac/prepare-onedeploy) — this repository
 - [one-deploy](https://github.com/OpenNebula/one-deploy) — official OpenNebula Ansible-based installer
 - [OpenNebula documentation](https://docs.opennebula.io/7.2)
-- [OpenNebula repository configuration](https://docs.opennebula.io/7.2/software/installation_process/manual_installation/opennebula_repository_configuration/)
+- [OpenNebula repository configuration](https://docs.opennebula.io/7.0/software/installation_process/manual_installation/opennebula_repository_configuration/)
 
 ---
 
